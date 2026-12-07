@@ -1,0 +1,201 @@
+CALENDRIER DE PUBLICATION - ScarCity (semaine du 23/11/2026)
+============================================================
+
+VUE D'ENSEMBLE
+--------------
+Mer. 25/11  14h00  Instagram - Reel (9:16)   EN  "Satisfaction garantie* !"
+Mer. 25/11  20h00  TikTok (9:16)             FR  "Satisfaction garantie* !"
+Sam. 28/11  14h00  TikTok (9:16)             EN  Slogan 5 mots
+Sam. 28/11  20h00  Instagram - Post feed     FR  Slogan 5 mots
+
+Logique : mercredi = jour de DECOUVERTE (Reel + TikTok, version accroche
+"satisfact") ; samedi = jour d'INSTALLATION (grille Instagram + TikTok EN,
+version slogan complet). Aucun doublon de fichier, aucune redite de legende.
+
+
+POST 1 - Mercredi 25 novembre 2026, 14h00 (Paris)
+-------------------------------------------------
+Plateforme : Instagram - REEL (video plein ecran)
+Format     : 9:16 (1080x1920)
+Fichier    : zcascade-flow-20-tiktok-satisfact-EN.mp4
+Version    : "Satisfaction guaranteed*!" -> "ScarCity"
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Generation Silix, Volume 1)
+Happiness, privacy, health: pick two. Satisfaction guaranteed*!
+*(...nothing in this city is guaranteed - hence the asterisk.)
+Out now - link in bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #SciFi #DystopianFiction #GenerationSilix
+#NewRelease #BookRecommendations #MustRead #AmReading
+
+Tuto : voir section B de TUTO-publication.txt
+
+
+POST 2 - Mercredi 25 novembre 2026, 20h00 (Paris)
+-------------------------------------------------
+Plateforme : TikTok
+Format     : 9:16 (1080x1920)
+Fichier    : zcascade-flow-20-tiktok-satisfact-FR.mp4
+Version    : "Satisfaction garantie* !" -> "ScarCity"
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Génération Silix, tome 1)
+Bonheur, santé, vie privée : choisissez-en deux. Satisfaction garantie* !
+*(...dans la cité, rien n'est garanti - voilà l'astérisque.)
+Disponible maintenant - lien en bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #Roman #ScienceFiction #Dystopie #GénérationSilix
+#Nouveauté #Lecture #ConseilLecture #PourToi #fyp
+
+Tuto : voir section A de TUTO-publication.txt
+
+
+POST 3 - Samedi 28 novembre 2026, 14h00 (Paris)
+-----------------------------------------------
+Plateforme : TikTok
+Format     : 9:16 (1080x1920)
+Fichier    : zcascade-flow-20-tiktok-EN.mp4
+Version    : Happiness -> Privacy -> Health -> Pick two. -> ScarCity
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Generation Silix, Volume 1)
+Happiness, privacy, health: pick two. In a city where everything is scarce,
+nothing ever comes free.
+Out now - link in bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #SciFi #DystopianFiction #GenerationSilix
+#NewRelease #BookRecommendations #MustRead #fyp
+
+Tuto : voir section A de TUTO-publication.txt
+
+
+POST 4 - Samedi 28 novembre 2026, 20h00 (Paris)
+-----------------------------------------------
+Plateforme : Instagram - POST FEED (grille du profil)
+Format     : 4:5 (1080x1350)
+Fichier    : zcascade-flow-20-instagram-FR.mp4
+Version    : Bonheur -> Santé -> Vie Privée -> Choisissez-en deux. -> ScarCity
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Génération Silix, tome 1)
+Bonheur, santé, vie privée : choisissez-en deux. Dans une cité où tout
+manque, rien n'est jamais gratuit.
+Disponible maintenant - lien en bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #Roman #ScienceFiction #Dystopie #GénérationSilix
+#Nouveauté #Lecture #ConseilLecture #Livre #ÀLire
+
+Tuto : voir section C de TUTO-publication.txt
+
+
+RAPPELS TRANSVERSAUX
+--------------------
+- Ne pas publier deux fois le meme fichier le meme jour (deja respecte ici).
+- Toutes les videos ont le bruit de vagues integre : si la plateforme propose
+  une musique, la baisser fortement ou ne pas en ajouter.
+- Les versions 9:16 restent utilisables en Reel a tout moment ;
+  les versions 4:5 restent utilisables en post feed a tout moment.
+- Reserve pour la suite : la campagne non utilisee de chaque langue
+  (5 mots EN, satisfact FR) peut servir de "rebond" 10-15 jours plus tard.
+
+
+============================================================
+SEMAINE DU 02/12/2026 - 4 POSTS (campagnes kroywen + bestlife)
+Exactement les memes horaires et le meme ordre que la
+semaine du 25/11 : Instagram EN / TikTok FR / TikTok EN /
+Instagram FR. Une seule campagne par creneau.
+============================================================
+
+POST 5 - Mercredi 2 décembre 2026, 14h00 (Paris)
+------------------------------------------------
+Plateforme : Instagram - REEL (video plein ecran)
+Format     : 9:16 (1080x1920)
+Fichier    : cascade-flow-20-tiktok-kroywen-EN.mp4
+Version    : "Paris is now Sirap" -> "Where is Kroywen?" -> ScarCity
+Duree      : 10,4 s
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Generation Silix, Volume 1)
+Paris is now Sirap. Where is Kroywen?
+Out now - link in bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #SciFi #DystopianFiction #GenerationSilix
+#NewRelease #BookRecommendations #MustRead #AmReading
+
+Tuto : section B
+
+
+POST 6 - Mercredi 2 décembre 2026, 20h00 (Paris)
+------------------------------------------------
+Plateforme : TikTok
+Format     : 9:16 (1080x1920)
+Fichier    : cascade-flow-20-tiktok-kroywen-FR.mp4
+Version    : "Paris est devenue Sirap" -> "Où se situe Kroywen ?" -> ScarCity
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Génération Silix, tome 1)
+Paris est devenue Sirap. Mais où se situe Kroywen ?
+Disponible maintenant - lien en bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #Roman #ScienceFiction #Dystopie #GénérationSilix
+#Nouveauté #Lecture #ConseilLecture #PourToi #fyp
+
+Tuto : section A
+
+
+POST 7 - Samedi 5 décembre 2026, 14h00 (Paris)
+----------------------------------------------
+Plateforme : TikTok
+Format     : 9:16 (1080x1920)
+Fichier    : cascade-flow-20-tiktok-bestlife-EN.mp4
+Version    : "job + hobby = jobby" -> "Switch to your BEST life!*" -> ScarCity
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Generation Silix, Volume 1)
+Job + hobby = jobby. Switch to your BEST life!*
+*(...in ScarCity, the best life comes at a cost - hence the asterisk.)
+Out now - link in bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #SciFi #DystopianFiction #GenerationSilix
+#NewRelease #BookRecommendations #MustRead #fyp
+
+Tuto : section A
+
+
+POST 8 - Samedi 5 décembre 2026, 20h00 (Paris)
+----------------------------------------------
+Plateforme : Instagram - POST FEED (grille du profil)
+Format     : 4:5 (1080x1350)
+Fichier    : cascade-flow-20-instagram-bestlife-FR.mp4
+Version    : "job + hobby = jobby" -> "Switchez vers votre meilleure vie !*" -> ScarCity
+
+Legende (a coller telle quelle) :
+📖 ScarCity - E.F. Wick (Génération Silix, tome 1)
+Job + hobby = jobby. Switchez vers votre meilleure vie !*
+*(...dans la cité, la meilleure vie a un prix - voilà l'astérisque.)
+Disponible maintenant - lien en bio 🔗
+
+Tags (a coller a la suite) :
+#ScarCity #EFWick #BookTok #Roman #ScienceFiction #Dystopie #GénérationSilix
+#Nouveauté #Lecture #ConseilLecture #Livre #ÀLire
+
+Tuto : section C
+
+
+EN RESERVE POUR PLUS TARD (4 declinaisons non utilisees cette semaine)
+---------------------------------------------------------------------
+- cascade-flow-20-tiktok-bestlife-EN.mp4   (Instagram Reel EN)
+- cascade-flow-20-tiktok-bestlife-FR.mp4   (TikTok FR)
+- cascade-flow-20-tiktok-kroywen-EN.mp4    (TikTok EN)
+- cascade-flow-20-instagram-kroywen-FR.mp4 (Instagram feed FR)
+
+NOTE COUVERTURES (posts kroywen / bestlife) : les videos durent 10,4 s,
+"ScarCity" apparait a 8,2 s. Placer le curseur de couverture apres 8,3 s.

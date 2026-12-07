@@ -1,0 +1,115 @@
+TUTORIELS DE PUBLICATION - Instagram & TikTok (posts ScarCity)
+==============================================================
+Companion du fichier CALENDRIER-publication.txt (4 posts programmés).
+
+RAPPEL DES FICHIERS
+-------------------
+Post 1  Mer 25/11 14h00  Instagram REEL       zcascade-flow-20-tiktok-satisfact-EN.mp4
+Post 2  Mer 25/11 20h00  TikTok               zcascade-flow-20-tiktok-satisfact-FR.mp4
+Post 3  Sam 28/11 14h00  TikTok               zcascade-flow-20-tiktok-EN.mp4
+Post 4  Sam 28/11 20h00  Instagram POST FEED  zcascade-flow-20-instagram-FR.mp4
+
+Toutes les videos : 8,4 s, son de vagues integre, texte deja anime dans
+l'image. Aucun montage a faire le jour J : il ne reste qu'a uploader,
+coller la legende (dans CALENDRIER-publication.txt) et programmer.
+
+
+A. PUBLIER / PROGRAMMER SUR TIKTOK
+----------------------------------
+Programmation automatique (recommandee, via le web) :
+1. Sur un ordinateur : ouvrir tiktok.com puis se connecter au compte.
+2. En haut a droite : "Upload" (ou tiktok.com/tiktokstudio/upload).
+3. Glisser le fichier video (colonne "Fichier asset" du calendrier).
+4. Legende : coller la legende du calendrier, PUIS les tags a la suite
+   (une seule zone de texte). Ne pas depasser ~2200 caracteres.
+5. Couverture : cliquer sur la vignette de couverture et deplacer le
+   curseur pour choisir une frame ou "ScarCity" est visible (apres 5 s
+   pour la version satisfact, apres 7 s pour la version 5 mots).
+6. Visibilite : "Tout le monde" ; autoriser commentaires, duette et
+   stitch si souhaite.
+7. Audio : NE PAS ajouter de musique (le bruit de vagues est deja dans
+   la video). Si TikTok en ajoute une par defaut, mettre le volume
+   original a 100 % et la musique ajoutee a 0 %.
+8. Calendrier : cocher "Programmer" / "Schedule", choisir la date
+   (25/11 ou 28/11) et l'heure exacte (20h00 ou 14h00, heure de Paris).
+   Limite TikTok : programmation jusqu'a 10 jours a l'avance.
+9. "Programmer" / "Schedule" : le post partira seul. Verifiable dans
+   TikTok Studio > Contenu > Programmations.
+
+Publication manuelle (secours, depuis le telephone) :
+1. App TikTok > bouton "+" > "Importer" > choisir la video dans la
+   pellicule (la transferer d'abord : AirDrop/cloud, SANS WhatsApp,
+   qui recompresse la video).
+2. Suite > coller legende + tags > couverture sur une frame "ScarCity" >
+   publier a l'heure prevue.
+Attention : la publication manuelle via l'app peut reencoder la video ;
+la voie web est plus fidele.
+
+
+B. INSTAGRAM - REEL (Post 1, mercredi 14h00, EN)
+------------------------------------------------
+Programmation automatique (recommandee, via Meta Business Suite) :
+1. Sur un ordinateur : ouvrir business.facebook.com (compte pro IG
+   connecte) > "Creer un post" > "Reel".
+2. Selectionner le fichier : zcascade-flow-20-tiktok-satisfact-EN.mp4.
+3. Legende : coller la legende + tags du calendrier (Post 1).
+4. Couverture : "Modifier la couverture" > choisir depuis la video une
+   frame ou "ScarCity" est visible.
+5. Options > desactiver "Partager sur Facebook" seulement si la page FB
+   n'est pas souhaitee (sinon laisser, cela augmente la portee).
+6. Choisir "Programmer" : date 25/11/2026, 14h00 Paris.
+7. "Programmer" : le Reel partira seul.
+
+Publication manuelle (secours, depuis l'app Instagram) :
+1. App > bouton "+" > "Reel" > selectionner la video dans la pellicule.
+2. Ne pas ajouter de musique ni de texte (tout est deja dans la video).
+3. Ecran suivant : coller legende + tags > "Parametres avances" >
+   "Programmer" si disponible (compte pro) sinon publier a 14h00.
+
+
+C. INSTAGRAM - POST FEED VIDEO 4:5 (Post 4, samedi 20h00, FR)
+------------------------------------------------------------
+Programmation automatique (via Meta Business Suite) :
+1. business.facebook.com > "Creer un post" > "Publication" (post feed).
+2. Selectionner : zcascade-flow-20-instagram-FR.mp4 (deja en 4:5, aucun
+   recadrage a faire).
+3. Legende : coller la legende + tags du calendrier (Post 4).
+4. Couverture : choisir une frame ou "ScarCity" est visible.
+5. "Programmer" : 28/11/2026, 20h00 Paris.
+
+Publication manuelle (secours, depuis l'app) :
+1. App Instagram > "+" > "Publication" > selectionner la video.
+2. Le cadre 4:5 est deja bon ; ne pas zoomer/recadrer.
+3. Filtre : aucun. Legende + tags > partager a 20h00.
+
+
+D. CHECK-LIST AVANT DE VALIDER CHAQUE POST
+------------------------------------------
+[ ] Le bon fichier est selectionne (voir calendrier, colonne Fichier).
+[ ] Le son est present (vagues audibles) ; musique ajoutee a 0 %.
+[ ] Legende colle + tags colles, aucun caractere perdu (emojis ok).
+[ ] Couverture : "ScarCity" lisible sur la vignette.
+[ ] Date et heure = calendrier (heure de Paris).
+[ ] Statut passe a "Programme" (ou publie) dans l'outil.
+[ ] Le jour J : verifier que le post est bien en ligne ; si echec de
+    programmation, publier manuellement avec le meme contenu.
+
+NOTE : les memes legendes/tags restent valables pour les rebonds
+(5 mots EN, satisfact FR) reserves pour plus tard.
+
+
+E. POSTS DE LA SEMAINE DU 02/12 (kroywen + bestlife)
+----------------------------------------------------
+4 posts seulement cette semaine, memes horaires et meme ordre que la
+semaine du 25/11 (mercredi = campagne kroywen, samedi = bestlife) :
+
+  Post 5   Mer 02/12 14h00  Instagram REEL        cascade-flow-20-tiktok-kroywen-EN.mp4
+  Post 6   Mer 02/12 20h00  TikTok                cascade-flow-20-tiktok-kroywen-FR.mp4
+  Post 7   Sam 05/12 14h00  TikTok                cascade-flow-20-tiktok-bestlife-EN.mp4
+  Post 8   Sam 05/12 20h00  Instagram POST FEED   cascade-flow-20-instagram-bestlife-FR.mp4
+
+Les sections A, B, C et D s'appliquent a l'identique. Ces videos durent
+10,4 s : pour la couverture, choisir une frame APRES 8,3 s, quand
+"ScarCity" est affiche. Les 4 declinaisons restantes (Reel EN bestlife,
+TikTok FR bestlife, TikTok EN kroywen, feed FR kroywen) restent en
+reserve pour une semaine ulterieure.
